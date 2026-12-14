@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101828">
+  <meta name="description" content="Dukaan — a simple e-commerce order and inventory management demo.">
+  <title>Dukaan — Store Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#dashboard" aria-label="Dukaan home">
+        <span class="brand-mark">D</span>
+        <span><strong>Dukaan</strong><small>STORE MANAGEMENT</small></span>
+      </a>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#dashboard" data-page="dashboard"><span class="nav-icon">▦</span>Overview</a>
+        <a href="#products" data-page="products"><span class="nav-icon">◇</span>Products</a>
+        <a href="#cart" data-page="cart"><span class="nav-icon">🛒</span>Shopping cart <b id="count">0</b></a>
+        <a href="#orders" data-page="orders"><span class="nav-icon">▤</span>Orders</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <span class="help-icon">✦</span>
+          <strong>Keep your store moving</strong>
+          <p>Manage products, track orders and stay on top of stock.</p>
+        </div>
+        <div class="profile">
+          <div class="avatar">DS</div>
+          <div><strong>Store Admin</strong><small>Local demo account</small></div>
+          <span class="profile-dots">•••</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">D</span><strong>Dukaan</strong></div>
+        <div class="breadcrumb"><span>Workspace</span><i>/</i><strong id="pageLabel">Overview</strong></div>
+        <div class="topbar-right"><span class="status-dot"></span><span>Demo store active</span><span class="top-avatar">DS</span></div>
+      </header>
+      <section class="page-content" id="view" aria-live="polite"></section>
+      <footer class="footer"><span>© 2026 Dukaan Store</span><span>Simple tools for smoother selling.</span></footer>
+    </main>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
